@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Dakar Découverte</title>
+  <link href="./output.css" rel="stylesheet">
+</head>
+<body class="bg-slate-50 text-slate-800">
+
+  <header class="bg-slate-900 shadow-lg">
+    <nav class="max-w-6xl mx-auto p-4 flex flex-col items-center gap-3 lg:flex-row lg:justify-between">
+      <a href="index.html" class="text-2xl font-bold text-orange-500">Dakar Découverte</a>
+      <ul class="flex flex-wrap justify-center gap-2 text-sm font-medium">
+        <li><a href="index.html" class="block bg-orange-500 text-white px-4 py-2 rounded-lg hover:bg-orange-600 focus:ring-4 focus:ring-orange-200">Accueil</a></li>
+        <li><a href="lieux.html" class="block bg-slate-800 text-white px-4 py-2 rounded-lg hover:bg-orange-500 focus:bg-orange-500 focus:ring-4 focus:ring-orange-200">Lieux</a></li>
+        <li><a href="circuits.html" class="block bg-slate-800 text-white px-4 py-2 rounded-lg hover:bg-orange-500 focus:bg-orange-500 focus:ring-4 focus:ring-orange-200">Circuits</a></li>
+        <li><a href="proposer.html" class="block bg-slate-800 text-white px-4 py-2 rounded-lg hover:bg-orange-500 focus:bg-orange-500 focus:ring-4 focus:ring-orange-200">Proposer un lieu</a></li>
+        <li><a href="contact.html" class="block bg-slate-800 text-white px-4 py-2 rounded-lg hover:bg-orange-500 focus:bg-orange-500 focus:ring-4 focus:ring-orange-200">Contact</a></li>
+        <li><a href="qui-suis-je.html" class="block bg-slate-800 text-white px-4 py-2 rounded-lg hover:bg-orange-500 focus:bg-orange-500 focus:ring-4 focus:ring-orange-200">Qui suis-je</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <section class="bg-[url('./image/accueil.jpeg')] bg-cover bg-center min-h-96 md:min-h-128 flex items-end px-4 py-8">
+    <div class="max-w-6xl mx-auto w-full">
+      <div class="max-w-md bg-slate-900/70 backdrop-blur-sm text-white rounded-2xl p-6 shadow-lg">
+        <h1 class="text-3xl md:text-4xl font-bold">Découvrez Dakar autrement</h1>
+        <p class="mt-3 text-slate-200">Lieux culturels, espaces de loisirs, sites naturels et bonnes adresses : tout Dakar au même endroit.</p>
+        <div class="mt-6 flex flex-col gap-3 sm:flex-row">
+          <a href="lieux.html" class="bg-orange-500 text-white text-center font-semibold px-6 py-3 rounded-lg hover:bg-orange-600 focus:ring-4 focus:ring-orange-200">Voir les lieux</a>
+          <a href="proposer.html" class="border-2 border-white text-white text-center font-semibold px-6 py-3 rounded-lg hover:bg-white hover:text-orange-600 focus:ring-4 focus:ring-orange-200">Proposer un lieu</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="bg-white">
+    <div class="max-w-4xl mx-auto px-4 py-12 text-center">
+      <h2 class="text-2xl font-bold">Une application pour explorer Dakar</h2>
+      <p class="mt-4 text-slate-600">
+        Dakar Découverte aide les habitants et les visiteurs à trouver des lieux à découvrir.
+        Parcourez la liste, consultez les fiches détaillées et proposez vos propres adresses.
+      </p>
+    </div>
+  </section>
+
+  <section class="max-w-6xl mx-auto px-4 py-12">
+    <h2 class="text-2xl font-bold text-center">Quelques lieux à découvrir</h2>
+    <div class="mt-8 grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6">
+
+      <article class="bg-white rounded-xl shadow overflow-hidden transition hover:shadow-xl">
+        <img src="./image/monument.jpg" alt="Monument de la Renaissance africaine" class="w-full h-48 object-cover">
+        <div class="p-4">
+          <span class="inline-block bg-orange-100 text-orange-700 text-xs font-semibold px-3 py-1 rounded-full">Culture</span>
+          <h3 class="mt-3 text-lg font-bold">Monument de la Renaissance africaine</h3>
+          <p class="mt-2 text-sm text-slate-600">Une statue monumentale avec une vue sur Dakar et l'océan.</p>
+          <a href="lieux.html" class="inline-block mt-4 bg-slate-900 text-white text-sm font-semibold px-4 py-2 rounded-lg hover:bg-orange-500 focus:bg-orange-500 focus:ring-4 focus:ring-orange-200">Voir la fiche</a>
+        </div>
+      </article>
+
+      <article class="bg-white rounded-xl shadow overflow-hidden transition hover:shadow-xl">
+        <img src="./image/goree.webp" alt="Île de Gorée" class="w-full h-48 object-cover">
+        <div class="p-4">
+          <span class="inline-block bg-orange-100 text-orange-700 text-xs font-semibold px-3 py-1 rounded-full">Histoire</span>
+          <h3 class="mt-3 text-lg font-bold">Île de Gorée</h3>
+          <p class="mt-2 text-sm text-slate-600">Une île chargée d'histoire, à quelques minutes de bateau de Dakar.</p>
+          <a href="lieux.html" class="inline-block mt-4 bg-slate-900 text-white text-sm font-semibold px-4 py-2 rounded-lg hover:bg-orange-500 focus:bg-orange-500 focus:ring-4 focus:ring-orange-200">Voir la fiche</a>
+        </div>
+      </article>
+
+      <article class="bg-white rounded-xl shadow overflow-hidden transition hover:shadow-xl">
+        <img src="./image/lac-rose.jpg" alt="Lac Rose" class="w-full h-48 object-cover">
+        <div class="p-4">
+          <span class="inline-block bg-orange-100 text-orange-700 text-xs font-semibold px-3 py-1 rounded-full">Nature</span>
+          <h3 class="mt-3 text-lg font-bold">Lac Rose</h3>
+          <p class="mt-2 text-sm text-slate-600">Un lac aux reflets roses, entouré de dunes.</p>
+          <a href="lieux.html" class="inline-block mt-4 bg-slate-900 text-white text-sm font-semibold px-4 py-2 rounded-lg hover:bg-orange-500 focus:bg-orange-500 focus:ring-4 focus:ring-orange-200">Voir la fiche</a>
+        </div>
+      </article>
+
+    </div>
+  </section>
+
+  <footer class="bg-slate-900 text-slate-300 text-center text-sm py-6">
+    <p>© 2026 Dakar_Découverte</p>
+  </footer>
+
+</body>
+</html>
