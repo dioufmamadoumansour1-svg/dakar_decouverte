@@ -39,3 +39,35 @@ Fichier : lieux.html
 ![Liste des lieux, suite](captures/liste-lieux-3.png)
 
 ![Liste des lieux, bas de page](captures/liste-lieux-4.png)
+
+## Fiche : Monument de la Renaissance africaine
+![Monument 1](captures/monument1.png)
+![Monument 2](captures/monument2.png)
+
+## Fiche : Île de Gorée
+![Gorée 1](captures/goree1.png)
+![Gorée 2](captures/goree2.png)
+
+## Fiche : Lac Rose
+![Lac Rose 1](captures/lac_rose1.png)
+![Lac Rose 2](captures/lac_rose2.png)
+
+## Fiche : Île de Ngor
+![Ngor 1](captures/ngor1.png)
+![Ngor 2](captures/ngor2.png)
+
+## Fiche : Hann
+![Hann 1](captures/hann1.png)
+![Hann 2](captures/hann2.png)
+
+## Fiche : Assemblée nationale
+![Assemblée 1](captures/assemble1.png)
+![Assemblée 2](captures/assemble2.png)
+
+## Fiche : Université Cheikh Anta Diop
+![UCAD 1](captures/ucad1.png)
+![UCAD 2](captures/ucad2.png)
+
+## Fiche : Massalikul Jinaan
+![Massalikul 1](captures/massalikul1.png)
+![Massalikul 2](captures/massalikul2.png)
