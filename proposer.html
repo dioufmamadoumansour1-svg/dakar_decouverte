@@ -1,0 +1,167 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Proposer un lieu - Dakar Découverte</title>
+  <link href="./output.css" rel="stylesheet" />
+</head>
+<body class="bg-slate-50 text-slate-800 min-h-screen flex flex-col">
+
+  <!-- En-tête -->
+  <header class="bg-white shadow">
+    <nav class="max-w-6xl mx-auto p-4 flex flex-col sm:flex-row items-center justify-between gap-4">
+      <a href="index.html" class="text-2xl font-bold text-orange-600">
+        Dakar Découverte
+      </a>
+      <ul class="flex flex-wrap items-center justify-center gap-6 text-sm font-medium">
+        <li>
+          <a href="index.html" class="hover:text-orange-600 focus:text-orange-600 transition duration-200">
+            Accueil
+          </a>
+        </li>
+        <li>
+          <a href="lieux.html" class="hover:text-orange-600 focus:text-orange-600 transition duration-200">
+            Lieux
+          </a>
+        </li>
+        <li>
+          <a href="proposer.html" class="text-orange-600 font-semibold">
+            Proposer un lieu
+          </a>
+        </li>
+      </ul>
+    </nav>
+  </header>
+
+  <!-- Contenu principal -->
+  <main class="flex-1 px-4 py-12">
+    <section class="max-w-2xl mx-auto bg-white p-6 sm:p-8 rounded-xl shadow">
+      <h1 class="text-2xl sm:text-3xl font-bold text-center text-slate-800">
+        Proposer un nouveau lieu
+      </h1>
+      <p class="text-sm text-slate-600 text-center mt-2 mb-8">
+        Partagez une adresse culturelle, naturelle, de loisirs ou de restauration à découvrir dans la région de Dakar.
+      </p>
+
+      <form action="lieux.html" method="get" class="space-y-5">
+        <!-- Nom du lieu -->
+        <div>
+          <label for="nom" class="block text-sm font-semibold text-slate-700 mb-1">
+            Nom du lieu <span class="text-orange-600">*</span>
+          </label>
+          <input
+            type="text"
+            id="nom"
+            name="nom"
+            required
+            placeholder="Ex. : Phare des Mamelles"
+            class="w-full px-4 py-2.5 border border-slate-300 rounded-lg focus:outline-none focus:ring-4 focus:ring-orange-200 focus:border-orange-500 transition duration-200"
+          />
+        </div>
+
+        <!-- Catégorie & Adresse (2 colonnes sur écran moyen) -->
+        <div class="grid grid-cols-1 sm:grid-cols-2 gap-5">
+          <div>
+            <label for="categorie" class="block text-sm font-semibold text-slate-700 mb-1">
+              Catégorie <span class="text-orange-600">*</span>
+            </label>
+            <select
+              id="categorie"
+              name="categorie"
+              required
+              class="w-full px-4 py-2.5 bg-white border border-slate-300 rounded-lg focus:outline-none focus:ring-4 focus:ring-orange-200 focus:border-orange-500 transition duration-200"
+            >
+              <option value="">-- Choisir une catégorie --</option>
+              <option value="culturel">Lieu culturel</option>
+              <option value="loisirs">Espace de loisirs</option>
+              <option value="naturel">Site naturel</option>
+              <option value="restauration">Restauration</option>
+            </select>
+          </div>
+
+          <div>
+            <label for="adresse" class="block text-sm font-semibold text-slate-700 mb-1">
+              Adresse ou zone <span class="text-orange-600">*</span>
+            </label>
+            <input
+              type="text"
+              id="adresse"
+              name="adresse"
+              required
+              placeholder="Ex. : Ouakam, Corniche Ouest"
+              class="w-full px-4 py-2.5 border border-slate-300 rounded-lg focus:outline-none focus:ring-4 focus:ring-orange-200 focus:border-orange-500 transition duration-200"
+            />
+          </div>
+        </div>
+
+        <!-- Description -->
+        <div>
+          <label for="description" class="block text-sm font-semibold text-slate-700 mb-1">
+            Description <span class="text-orange-600">*</span>
+          </label>
+          <textarea
+            id="description"
+            name="description"
+            rows="4"
+            required
+            placeholder="Décrivez brièvement ce lieu, son ambiance et pourquoi le visiter..."
+            class="w-full px-4 py-2.5 border border-slate-300 rounded-lg focus:outline-none focus:ring-4 focus:ring-orange-200 focus:border-orange-500 transition duration-200"
+          ></textarea>
+        </div>
+
+        <!-- Image (facultative) -->
+        <div>
+          <label for="image" class="block text-sm font-semibold text-slate-700 mb-1">
+            Adresse de l'image <span class="text-slate-400 font-normal">(facultative)</span>
+          </label>
+          <input
+            type="url"
+            id="image"
+            name="image"
+            placeholder="https://exemple.com/photo.jpg"
+            class="w-full px-4 py-2.5 border border-slate-300 rounded-lg focus:outline-none focus:ring-4 focus:ring-orange-200 focus:border-orange-500 transition duration-200"
+          />
+        </div>
+
+        <!-- Horaires -->
+        <div>
+          <label for="horaires" class="block text-sm font-semibold text-slate-700 mb-1">
+            Horaires ou indication <span class="text-orange-600">*</span>
+          </label>
+          <input
+            type="text"
+            id="horaires"
+            name="horaires"
+            required
+            placeholder="Ex. : Tous les jours de 8h00 à 20h00 (ou Accès libre)"
+            class="w-full px-4 py-2.5 border border-slate-300 rounded-lg focus:outline-none focus:ring-4 focus:ring-orange-200 focus:border-orange-500 transition duration-200"
+          />
+        </div>
+
+        <!-- Boutons d'action -->
+        <div class="pt-4 flex flex-col sm:flex-row items-center justify-end gap-3">
+          <a
+            href="lieux.html"
+            class="w-full sm:w-auto text-center px-6 py-2.5 border border-slate-300 text-slate-700 font-semibold rounded-lg hover:bg-slate-100 focus:outline-none focus:ring-4 focus:ring-slate-200 transition duration-200"
+          >
+            Annuler
+          </a>
+          <button
+            type="submit"
+            class="w-full sm:w-auto px-6 py-2.5 bg-orange-500 text-white font-semibold rounded-lg hover:bg-orange-600 focus:outline-none focus:ring-4 focus:ring-orange-200 transition duration-200 cursor-pointer"
+          >
+            Proposer ce lieu
+          </button>
+        </div>
+      </form>
+    </section>
+  </main>
+
+  <!-- Pied de page -->
+  <footer class="bg-slate-800 text-slate-300 text-center py-6 text-sm">
+    <p>&copy; 2026 Dakar Découverte — Tous droits réservés.</p>
+  </footer>
+
+</body>
+</html>
