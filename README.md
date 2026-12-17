@@ -71,3 +71,7 @@ Fichier : lieux.html
 ## Fiche : Massalikul Jinaan
 ![Massalikul 1](captures/massalikul1.png)
 ![Massalikul 2](captures/massalikul2.png)
+
+## Proposer un lieu
+![Proposer 1](captures/proposer1.png)
+![Proposer 2](captures/proposer2.png)
